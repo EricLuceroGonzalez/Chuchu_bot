@@ -14762,3 +14762,11 @@ Aleph-Cero
 2026-12-29 02:51:03,105 - INFO - ✅ [bluesky] publicado: at://did:plc:22xa6t4sh5lkdduubrz5rzhg/app.bsky.feed.post/3n5rniajtni2x
 2026-12-29 02:51:03,155 - INFO - MongoDB actualizado: 68472528d46fb54fd972c461 → ['bluesky']
 2026-12-29 02:51:03,155 - INFO - --- FIN DE LA EJECUCIÓN ---
+2026-12-29 16:19:02,352 - INFO - ***** 2026-12-29 16:19:02 — INICIANDO BOT *****
+2026-12-29 16:19:02,352 - INFO - Redes activas: ['bluesky']
+2026-12-29 16:19:04,030 - INFO - Bluesky: conectado como chuchumartinez.bsky.social.
+2026-12-29 16:19:04,577 - INFO - Connected to db successfully!
+2026-12-29 16:19:04,855 - INFO - Candidato ID 6847252ed46fb54fd972c47e | intento 1 | 157 chars
+2026-12-29 16:19:04,969 - INFO - ✅ [bluesky] publicado: at://did:plc:22xa6t4sh5lkdduubrz5rzhg/app.bsky.feed.post/3n5t2n4grdf2h
+2026-12-29 16:19:04,999 - INFO - MongoDB actualizado: 6847252ed46fb54fd972c47e → ['bluesky']
+2026-12-29 16:19:04,999 - INFO - --- FIN DE LA EJECUCIÓN ---
